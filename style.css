@@ -8,3 +8,87 @@ html, body {
     height: 100%;
     width: 100%;
 }
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+nav{
+    height: 100vh;
+    width: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    border-right: 1px solid black;
+}
+
+nav h5 {
+    font-size: 25px;
+}
+
+.nav1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.herosection {
+    height: 100vh;
+    width: 95%;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.herosection .nav {
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.herosection .nav input {
+    width: 93%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(226, 226, 226);
+}
+
+.herosection .filters {
+    width: 95%;
+    height: auto;
+    display: flex;
+    font-family: monospace;
+    gap: 30px;
+    
+}
+
+.herosection .filters h5 {
+    font-size: 17px;
+    font-weight: 400;
+}
+.herosection .images {
+    width: 100%;
+    height: auto;
+    column-count: 4;
+    column-gap: 15px;
+}
+
+.herosection .images img {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.herosection .images img:hover {
+    transform: scale(1.05);
+}
