@@ -23,7 +23,7 @@ nav{
     justify-content: space-between;
     align-items: center;
     padding: 30px 20px;
-    border-right: 1px solid black;
+    border-right: 1px solid gray;
 }
 
 nav h5 {
@@ -44,6 +44,7 @@ nav h5 {
     display: flex;
     flex-direction: column;
     gap: 30px;
+    overflow: hidden;
 }
 .herosection .nav {
     width: 100%;
@@ -59,25 +60,28 @@ nav h5 {
     border-radius: 10px;
     border: none;
     background-color: rgb(226, 226, 226);
+    padding-left: 20px;
+    font-size: 20px;
 }
 
 .herosection .filters {
     width: 95%;
     height: auto;
     display: flex;
-    font-family: monospace;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
     gap: 30px;
     
 }
 
 .herosection .filters h5 {
-    font-size: 17px;
-    font-weight: 400;
+    font-size: 15px;
+    font-weight: 500;
 }
 .herosection .images {
     width: 100%;
     height: auto;
-    column-count: 4;
+    column-count: 5;
     column-gap: 15px;
 }
 
